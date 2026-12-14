@@ -5,5 +5,5 @@ while L:
  d={g.find('S'):0};q=[*d]
  for x in q:
   for y in x-1,x+1,x-w,x+w:
-   if y not in d and g[y]!='#':d[y]=d[x]+1;q+=y,
+   if y not in d and g[y]!="#":d[y]=d[x]+1;q+=y,
  print(d.get(g.find('E'),-1),file=O)
