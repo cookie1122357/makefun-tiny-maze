@@ -9,4 +9,4 @@ for m in re.findall('[^\d]*S[^\d]*',open(p).read()):
   x=q.popleft()
   for y in x-1,x+1,x-w,x+w:
    if y not in d and g[y]!="#":d[y]=d[x]+1;q.append(y)
- print(d.get(g.find('S'),-1),file=o)
+ print(d.get(g.find("S"),-1),file=o)
